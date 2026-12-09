@@ -9,5 +9,27 @@
     "apk": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/apps/ak-demo.apk",
     "downloads": 0,
     "published": "2026-11-29"
+  },
+  {
+    "id": "wclient",
+    "name": "WClient",
+    "creator": "RetrivedMods",
+    "description": "Enchanced experience for Minecraft PE.",
+    "version": "39.0",
+    "icon": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/icons/wclient.png",
+    "apk": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/apps/WClientv39.0.apk",
+    "downloads": 0,
+    "published": "2026-11-9"
+  },
+  {
+    "id": "lumina",
+    "name": "Lumina Client",
+    "creator": "Lumina Project",
+    "description": "Lumina is a Hack Client with very much modules.",
+    "version": "39.0",
+    "icon": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/icons/luminaClient.png",
+    "apk": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/apps/luminaClient.apk",
+    "downloads": 0,
+    "published": "2026-10-27"
   }
 ]
