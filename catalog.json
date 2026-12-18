@@ -31,5 +31,16 @@
     "apk": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/apps/luminaClient.7z",
     "downloads": 1,
     "published": "2026-10-27"
+  },
+  {
+    "id": "tcai",
+    "name": "TcAI",
+    "creator": "Azul991354",
+    "description": "Best uncensored AI using Qwen 4 35b a3b UNCENSORED for coding and other things.",
+    "version": "39.0",
+    "icon": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/icons/tcai.png",
+    "apk": "https://raw.githubusercontent.com/Azul991354/akstoredb/main/apps/TcAIv1.0.0-release.apk",
+    "downloads": 0,
+    "published": "2026-10-27"
   }
 ]
